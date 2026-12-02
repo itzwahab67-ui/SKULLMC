@@ -1,0 +1,3 @@
+# URL of your link server (no trailing slash) and the same SECRET you start the server with
+api: "https://link.example.com"
+secret: "change-me"

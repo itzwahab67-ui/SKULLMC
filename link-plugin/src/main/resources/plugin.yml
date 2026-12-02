@@ -1,0 +1,8 @@
+name: SkullLink
+version: 1.0.0
+main: fun.skullmc.link.SkullLink
+api-version: "1.20"
+commands:
+  link:
+    description: Link your account with the SkullMC website
+    usage: /link <code>
